@@ -75,7 +75,7 @@ upstream-spire-agent:
       registry: cgr.dev
       repository: chainguard/bash
       pullPolicy: IfNotPresent
-      tag: latest@sha256:2d2c16c60135177c694a1a013f403fba5c92252a7d0b7a02c5a875d2a69f45ec
+      tag: latest@sha256:8f850135a5f131742fc275dc7920d2dfee578d3085ccf6ae052d73d9ec4937a7
   serviceAccount:
     name: spire-agent-upstream
   server:
