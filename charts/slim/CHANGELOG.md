@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.10.0](https://github.com/agntcy/slim-staging/compare/helm-slim-v2.9.2...helm-slim-v2.10.0) (2026-12-18)
+
+
+### Features
+
+* upgrade slim, control plane and channel manager to 3.6.0 ([#109](https://github.com/agntcy/slim-staging/issues/109)) ([8dd8836](https://github.com/agntcy/slim-staging/commit/8dd8836408e0298bc5b41bc9df56d1e87294da18))
+
 ## [2.9.2](https://github.com/agntcy/slim-staging/compare/helm-slim-v2.9.1...helm-slim-v2.9.2) (2026-11-05)
 
 
