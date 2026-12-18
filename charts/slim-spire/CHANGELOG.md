@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [2.0.5](https://github.com/agntcy/slim-staging/compare/helm-slim-spire-v2.0.4...helm-slim-spire-v2.0.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* replace non-breaking spaces in spire-agent values comment ([#111](https://github.com/agntcy/slim-staging/issues/111)) ([5866b2f](https://github.com/agntcy/slim-staging/commit/5866b2f1aa93f3bf5c0a6bd9437203a765eafa58))
+
 ## [2.0.4](https://github.com/agntcy/slim-staging/compare/helm-slim-spire-v2.0.3...helm-slim-spire-v2.0.4) (2026-10-11)
 
 
