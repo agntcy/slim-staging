@@ -159,7 +159,7 @@ fsGroupFix:
     registry: cgr.dev
     repository: chainguard/bash
     pullPolicy: IfNotPresent
-    tag: latest@sha256:2d2c16c60135177c694a1a013f403fba5c92252a7d0b7a02c5a875d2a69f45ec
+    tag: latest@sha256:c2b5210a7d21d2087ea7c92fc0c48df2ab5be5d1e1668be57eaec86cfd1a7af5
 
 keyManager:
   memory:
@@ -317,7 +317,7 @@ socketAlternate:
     registry: cgr.dev
     repository: chainguard/bash
     pullPolicy: IfNotPresent
-    tag: latest@sha256:2d2c16c60135177c694a1a013f403fba5c92252a7d0b7a02c5a875d2a69f45ec
+    tag: latest@sha256:c2b5210a7d21d2087ea7c92fc0c48df2ab5be5d1e1668be57eaec86cfd1a7af5
 
 hostCert:
   ## @param hostCert.image.registry The OCI registry to pull the image from
@@ -329,7 +329,7 @@ hostCert:
     registry: cgr.dev
     repository: chainguard/min-toolkit-debug
     pullPolicy: IfNotPresent
-    tag: latest@sha256:2daf39a4c807b47091134e7eebfad05ff17e43afd591e80a5f8faa20efc55531
+    tag: latest@sha256:fc17567deb5b42efa44018cf8b107165715548a0da75659d92fe9099d97bb715
 
 ## @param priorityClassName Priority class assigned to daemonset pods. Can be auto set with global.recommendations.priorityClassName.
 priorityClassName: ""
